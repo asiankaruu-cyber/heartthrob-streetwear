@@ -1,0 +1,20 @@
+{
+  "name": "heartthrob-streetwear",
+  "version": "1.0.0",
+  "description": "Premium streetwear e-commerce website.",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "keywords": [
+    "streetwear",
+    "ecommerce",
+    "heartthrob"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
